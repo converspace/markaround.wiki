@@ -1,3 +1,5 @@
+`.mard` file extension is available.
+
 * http://www.wikicreole.org/wiki/Talk.ChangeLinebreakMarkupProposal
 * http://www.wikicreole.org/wiki/ChangeLinebreakMarkupProposal
 * https://github.com/TryGhost/Ghost/wiki/Haunted-Markdown
